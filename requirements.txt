@@ -1,0 +1,4 @@
+great-expectations
+psycopg2-binary
+dbt-postgres
+sqlalchemy
