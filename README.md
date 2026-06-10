@@ -61,3 +61,21 @@ cd dbt_project && dbt run && dbt test
 
 ## License
 MIT
+
+## Tech Stack
+
+| Technology | Purpose |
+|------------|---------|
+| Python | Ingestion |
+| dbt | Data Validation/Testing |
+| Great Expectations | Quality Suites |
+| PostgreSQL | Storage |
+
+## Tech Stack
+
+| Technology | Purpose |
+|------------|---------|
+| Python | Ingestion |
+| dbt | Data Validation/Testing |
+| Great Expectations | Quality Suites |
+| PostgreSQL | Storage |
